@@ -1,3 +1,3 @@
 infra/fast.txt filter=git-crypt diff=git-crypt
-strat/alice.txt filter=git-crypt-alic diff=git-crypt-alice
+strat/alice.txt filter=git-crypt-alice diff=git-crypt-alice
 strat/bob.txt filter=git-crypt-bob diff=git-crypt-bob
